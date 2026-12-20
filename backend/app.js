@@ -1,0 +1,13 @@
+const express = require('express'), cors = require('cors'), path = require('path'), rateLimit = require('express-rate-limit');
+const routes = require('./routes');
+const { notFound, errorHandler } = require('./middleware/error');
+const app = express();
+app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173' }));
+app.use(express.json({ limit: '1mb' }));
+if (process.env.NODE_ENV !== 'test') app.use('/api', rateLimit({ windowMs: 15 * 60 * 1000, max: 300, standardHeaders: true, message: { success: false, message: 'Too many requests, try again later' } }));
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
+app.get('/api/health', (req, res) => res.json({ success: true, message: 'ok' }));
+app.use('/api', routes);
+app.use(notFound);
+app.use(errorHandler);
+module.exports = app;
