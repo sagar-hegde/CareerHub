@@ -2,7 +2,7 @@
 
 CareerHub connects job seekers with recruiters. Candidates search and apply for jobs and track applications; recruiters post jobs, review applicants and update statuses; admins approve listings and verify companies.
 
-**Problem statement:** hiring is scattered across emails and spreadsheets. CareerHub gives each role one place to manage the process.
+**Problem statement:** hiring is scattered across emails and spreadsheets. CareerHub gives each role one place to manage the process. 
 
 ## Features
 - **Public:** home page, job search (title, company, location, type, experience) with pagination, job details, login/register, about, 404
