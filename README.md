@@ -60,6 +60,14 @@ cd backend && npm run seed && npm run dev    # API: http://localhost:5000
 cd frontend && npm run dev                   # App: http://localhost:5173
 ```
 
+## Screenshots
+
+### CareerHub Home Page
+
+The home page welcomes users to CareerHub and provides quick access to the latest job opportunities.
+
+![CareerHub Home Page](frontend/home.png)
+
 ## Demo credentials (development only)
 Password for all seeded users is the `SEED_PASSWORD` in `backend/.env`.  <!--seed password to be set -->  
 - Admin: `admin@careerhub.dev`
