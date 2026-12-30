@@ -68,6 +68,18 @@ The home page welcomes users to CareerHub and provides quick access to the lates
 
 ![CareerHub Home Page](frontend/home.png)
 
+CareerHub Candidate Page: 
+
+![CareerHub Candidate Page](frontend/candidate.png)
+
+CareerHub Recruiter Page: 
+
+![CareerHub Recruiter Page](frontend/recruiter.png)
+
+CareerHub Admin Page: 
+
+![CareerHub Admin Page](frontend/admin.png)
+
 ## Demo credentials (development only)
 Password for all seeded users is the `SEED_PASSWORD` in `backend/.env`.  <!--seed password to be set -->  
 - Admin: `admin@careerhub.dev`
